@@ -1,0 +1,33 @@
+
+:root{
+  --bg:#0b0710;
+  --panel:#15101d;
+  --text:#f4f1f7;
+  --muted:#aaa1b5;
+  --purple:#7d3cff;
+  --pink:#d92f9f;
+  --red:#ff294d;
+  --border:#30263a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(circle at top,#21102e 0,#0b0710 45%,#050407 100%);
+  color:var(--text);
+  font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.7;
+}
+.container{max-width:900px;margin:auto;padding:42px 22px 80px}
+header{padding:28px 0 35px;border-bottom:1px solid var(--border);margin-bottom:34px}
+.logo{font-size:34px;font-weight:800;letter-spacing:.04em}
+.logo span{background:linear-gradient(90deg,var(--purple),var(--pink),var(--red));-webkit-background-clip:text;color:transparent}
+.badge{display:inline-block;margin-left:10px;padding:4px 9px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:12px}
+h1{font-size:38px;line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin-top:34px;color:#fff}
+p,li{color:#d7d0dc}
+a{color:#d58aff}
+.card{background:rgba(21,16,29,.82);border:1px solid var(--border);border-radius:18px;padding:26px}
+.notice{border-left:4px solid var(--pink);padding:14px 18px;background:#170d1d;border-radius:10px;margin:24px 0}
+footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);padding-top:22px}
+nav{margin:18px 0 0}
+nav a{margin-right:18px;text-decoration:none}
